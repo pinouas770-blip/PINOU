@@ -1,0 +1,10 @@
+{
+  "name": "Remix Remix Mivtsaïm Paris 13e — Hanoucca",
+  "description": "Coordination familiale en temps réel pour les Mivtsaïm de Hanoucca dans le 13e arrondissement de Paris.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
